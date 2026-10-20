@@ -691,6 +691,19 @@
       "localisation": [
         "Montpellier"
       ]
+    },
+    {
+      "nom": "Juliette Petitjean",
+      "equipe": "Ressources en sols sous changements globaux",
+      "tutelles": [
+        "IRD"
+      ],
+      "sexe": "F",
+      "statut": "CDD",
+      "role": "Ingénieur d'études",
+      "localisation": [
+        "Montpellier"
+      ]
     }
   ]
 }
