@@ -236,8 +236,11 @@ document.addEventListener("click", e => { if(!$("searchBox").contains(e.target))
 
 // --- Mode d'affichage : défilement horizontal ou tout sur la largeur (choix mémorisé) ---
 const FIT_KEY = "lisahdle:fit";
-let fit = false;
-try { fit = localStorage.getItem(FIT_KEY) === "1"; } catch(e) {}
+let fit = true;
+try {
+  const saved = localStorage.getItem(FIT_KEY);
+  if (saved !== null) fit = saved === "1";
+} catch(e) {}
 function setFit(on){
   document.body.classList.toggle("fit", on);
   const label = on ? "Activer le défilement horizontal" : "Tout afficher sur la largeur";
