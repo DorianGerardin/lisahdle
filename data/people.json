@@ -99,7 +99,7 @@
       ],
       "sexe": "H",
       "statut": "Permanent",
-      "role": "Chercheur",
+      "role": "Enseignant-chercheur",
       "localisation": [
         "Montpellier"
       ]
@@ -229,7 +229,7 @@
       ],
       "sexe": "F",
       "statut": "Permanent",
-      "role": "Chercheur",
+      "role": "Enseignant-chercheur",
       "localisation": [
         "Montpellier"
       ]
@@ -434,7 +434,7 @@
     },
     {
       "nom": "Nicolas Devaux",
-      "equipe": "Ressources en sols sous changements globaux",
+      "equipe": "Ecohydrologie des agrosystèmes",
       "tutelles": [
         "Supagro"
       ],
@@ -570,7 +570,7 @@
       ],
       "sexe": "H",
       "statut": "Permanent",
-      "role": "Chercheur",
+      "role": "Enseignant-chercheur",
       "localisation": [
         "Montpellier"
       ]
@@ -603,7 +603,7 @@
     },
     {
       "nom": "Manon Bouvard",
-      "equipe": "Ressources en sols sous changements globaux",
+      "equipe": "Ecohydrologie des agrosystèmes",
       "tutelles": [
         "INRAE"
       ],
@@ -696,7 +696,7 @@
       "nom": "Juliette Petitjean",
       "equipe": "Ressources en sols sous changements globaux",
       "tutelles": [
-        "IRD"
+        "INRAE"
       ],
       "sexe": "F",
       "statut": "CDD",

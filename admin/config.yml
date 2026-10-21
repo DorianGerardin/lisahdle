@@ -22,7 +22,10 @@ collections:
             summary: "{{fields.nom}} ({{fields.equipe}})"
             fields:
               - { label: Nom complet, name: nom, widget: string, hint: "Ce nom est celui proposé dans les suggestions. Il doit être unique." }
-              - { label: Équipe, name: equipe, widget: string }
+              - label: Équipe
+                name: equipe
+                widget: select
+                options: ["Ressources en sols sous changements globaux", "Ecohydrologie des agrosystèmes", "Contaminants des sols & des eaux", "Pôle gestion administrative", "Pôle système d'information", "Pôle observation & expérimentation", "OpenFLUID & ingénierie de la modélisation des paysages"]
               - label: Tutelles
                 name: tutelles
                 widget: list
